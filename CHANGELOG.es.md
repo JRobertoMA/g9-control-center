@@ -7,7 +7,7 @@
 Gracias a todos los que enviaron diagnósticos. La mayoría de estos arreglos son para las macros de más de 11 pasos, creadas con la app de Lenovo:
 
 - **Al volver a leer se conservan los eventos de macro ya leídos.** Después de una macro larga, el firmware del mando se cuelga si se vuelven a leer eventos de macro, así que G9 Control deja de leerlos hasta que reconectes el mando. Antes, al volver a leer también se perdían los que ya se habían leído.
-- **Un estado más claro al terminar la lectura:** dice cuántas lecturas de macro faltan y por qué, en lugar de un «27/31» que parecía un fallo del mando.
+- **Un estado más claro al terminar la lectura:** dice cuántos eventos de macro quedaron sin leer y por qué, en lugar de un «27/31» que parecía un fallo del mando.
 - **Si el mando deja de responder, la lectura se detiene.** En lugar de una lista de errores, sale un solo aviso: el mando suele reiniciarse solo en unos 20 segundos y se vuelve a leer al reconectar. Puede pasar cuando la app de Lenovo acaba de leer una macro larga.
 - **Luz del botón Home:** ya no se manda una corrección para la parte del color que el mando no guarda (el tono de un gris, o cualquier color con brillo 0).
 - **Registro:** «Mando detectado en modo Xbox» (o DS5) sale una sola vez, no cada vez que la app lo comprueba.

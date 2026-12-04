@@ -7,7 +7,7 @@
 Thanks to everyone who sent diagnostics. Most of these fixes are for macros longer than 11 steps, made with Lenovo’s app:
 
 - **Reading again keeps the macro events already read.** After a long macro, the controller firmware hangs if macro events are read again. G9 Control stops reading them until you reconnect the controller. Before, reading again also lost the events already read.
-- **A clearer status after a read:** it says how many macro reads are pending and why, instead of a count like “27/31” that looked like a controller fault.
+- **A clearer status after a read:** it says how many macro events were not read and why, instead of a count like “27/31” that looked like a controller fault.
 - **If the controller stops responding, reading stops.** Instead of a list of errors, you get one message: the controller usually restarts by itself in about 20 seconds, and it is read again when it reconnects. This can happen when Lenovo’s app has just read a long macro.
 - **Home button light:** no extra correction is sent for the part of the color the controller doesn’t store (the hue of a gray, or any color with brightness 0).
 - **Log:** “Controller detected in Xbox mode” (or DS5) appears once, not every time the app checks.
