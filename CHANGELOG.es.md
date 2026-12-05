@@ -2,7 +2,7 @@
 
 [English](CHANGELOG.md) · **Español**
 
-## 0.11.5 — 2026‑12‑05
+## 0.11.5 — 2026‑12‑05 (estable)
 
 - **Brillo del arcoíris (G9 2026):** con el efecto Arcoíris, el deslizador **Brillo** del anillo regula ahora el brillo del arcoíris (1–100 %). El mando lo guarda en un byte que Fijo y Respiración ignoran; gracias a quien abrió el [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2), que lo encontró en el firmware. Con Arcoíris, el tono y la saturación quedan desactivados, porque no los usa. Los perfiles y respaldos guardados con Arcoíris también restauran su brillo. Aún sin comprobar en el G9 (2025) y el G9 无极, así que en ellos funciona como antes.
 - **Arreglado: «Sincronizar» de los anillos.** Salía apagado cuando los dos anillos tenían el mismo efecto pero guardaban colores distintos (por ejemplo, dos arcoíris), y solo cambiaba un anillo. Ahora compara solo lo que usa el efecto y sigue encendido después de aplicar.
