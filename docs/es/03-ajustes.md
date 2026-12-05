@@ -83,7 +83,7 @@ Los anillos de los sticks son las “tiras” 1 (izquierdo) y 2 (derecho).
 - **Color HSB:** H 0–255 (= 0–360°), S 0–100, B 0–100. **B es el brillo real.**
 - **Efectos:** `01` fijo · `02` respiración · `04` arcoíris · `FF` apagado. El atajo M + stick ← → los recorre en ese orden.
 - **Velocidad:** 0–255 (solo en efectos animados). La interfaz oficial la muestra en %: `byte = (% × 255 + 50) / 100`.
-- **Byte 10:** la app oficial lo llama “brillo”, pero **el mando ignora su escritura** y no tiene efecto visible. Solo cambia con el restablecer de fábrica (que lo pone en 128).
+- **Byte 10:** la app oficial lo llama “brillo”. Con Fijo y Respiración **el mando ignora su escritura**, y solo el restablecer de fábrica lo cambia (a 128). **Con Arcoíris se guarda y regula el brillo del arcoíris** (0–255); ver [fallos y limitaciones](05-fallos-y-limitaciones.md#byte-10-de-los-anillos).
 - ⚠️ **El mando redondea el color hacia abajo al guardarlo:** al escribir H 179 S 100 B 25 se lee 178 / 100 / 24. Para obtener el valor exacto hay que escribir el objetivo más la diferencia observada (180 → se guarda 179). Al verificar, conviene una tolerancia de ±2.
 
 ## Luz del Home (`05 08`)

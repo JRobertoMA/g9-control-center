@@ -28,7 +28,9 @@ Al guardar un color, el mando lo redondea hacia abajo (H 179 → 178, B 25 → 2
 
 ## Byte 10 de los anillos
 
-El mando ignora la escritura de ese byte (la app oficial lo llama “brillo”). Solo el restablecer de fábrica lo cambia (a 128). El brillo real es la B del color.
+Con **Fijo** y **Respiración**, el mando ignora la escritura de ese byte (la app oficial lo llama “brillo”), y solo el restablecer de fábrica lo cambia (a 128). Ahí, el brillo real es la B del color.
+
+Con **Arcoíris** (`04`), el byte 10 **se guarda y regula el brillo**: `FF` es el máximo, `20` se ve claramente más tenue, y M + stick izquierdo ↑↓ lo cambia sin tocar la B (comprobado en el G9 2026, 2026‑12‑05; lo encontró en el firmware quien abrió el [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2)). Para devolver el byte 10 a un valor, escríbelo primero con Arcoíris y después cambia el efecto.
 
 ## El valor de modo “DS5” lleva a Xbox
 

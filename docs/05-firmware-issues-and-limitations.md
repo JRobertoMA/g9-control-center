@@ -28,7 +28,9 @@ When storing a color, the controller rounds it down (H 179 → 178, B 25 → 24)
 
 ## Ring byte 10
 
-The controller ignores writes to that byte (the official app calls it “brightness”). Only the factory reset changes it (to 128). The actual brightness is the color’s B.
+With **Solid** and **Breathing**, the controller ignores writes to that byte (the official app calls it “brightness”), and only the factory reset changes it (to 128). There, the actual brightness is the color’s B.
+
+With **Rainbow** (`04`), byte 10 **is stored and sets the brightness**: `FF` is full, `20` is clearly dimmer, and M + left stick ↑↓ steps it while B stays unchanged (verified on the G9 2026, 2026‑12‑05; found in the firmware by the reporter of [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2)). To put byte 10 back to a value, write it with Rainbow first, then change the effect.
 
 ## The “DS5” mode value leads to Xbox
 
