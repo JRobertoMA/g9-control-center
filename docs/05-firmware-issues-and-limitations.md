@@ -52,14 +52,12 @@ Tested with three different headphones:
 |---|---|
 | **Android** | ✅ Work: Android sees the controller as a USB headset (output and microphone) |
 | Xbox | ❌ No sound: the controller exposes no audio; the tablet plays it |
-| DS5 | ❌ No sound: the controller exposes DualSense‑style audio, but Android only creates the microphone; the tablet plays it |
+| DS5 | ❌ No sound on the tablet: the controller exposes a normal stereo output, but Android discards it (`hasOutput: false`), most likely because it treats Sony controllers' audio output as unwanted. On a phone with Android 13 it does play |
 
-**Volume is low** even with Android at maximum:
-- Home + D‑pad ↑/↓ only sends normal volume keys to Android;
-- the official app has no audio command;
-- the USB sound card’s own volume cannot be reached without root.
+**Volume** (updated 2026‑12‑05): on 2026‑11‑02 it sounded low even with Android at maximum. On 2026‑12‑05 it sounds loud on the same tablet (ZUI 18.0.12.187), both through a hub and plugged in directly. The tablet software and the headphones were the same both days, so the cause of the low volume is unknown. Read with root on another phone, the controller's own USB volume is already almost at maximum (145 of 147, −1.3 dB), so the controller does not limit it.
 
-G9 Control cannot raise it.
+- Home + D‑pad ↑/↓ only sends normal volume keys to Android.
+- The official app has no audio command.
 
 ## The official app can overwrite the configuration
 

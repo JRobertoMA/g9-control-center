@@ -52,14 +52,12 @@ Probado con tres auriculares distintos:
 |---|---|
 | **Android** | ✅ Funcionan: Android ve el mando como unos auriculares USB (salida y micrófono) |
 | Xbox | ❌ Sin sonido: el mando no ofrece audio; suena la tablet |
-| DS5 | ❌ Sin sonido: el mando ofrece audio como un DualSense, pero Android solo crea el micrófono; suena la tablet |
+| DS5 | ❌ Sin sonido en la tablet: el mando ofrece una salida estéreo normal, pero Android la descarta (`hasOutput: false`), seguramente porque no usa la salida de audio de los mandos de Sony. En un móvil con Android 13 sí suena |
 
-**El volumen es bajo** incluso con Android al máximo:
-- Home + cruceta ↑/↓ solo envía teclas de volumen normales a Android;
-- la app oficial no tiene ningún comando de audio;
-- el volumen propio de la tarjeta de sonido USB no es accesible sin root.
+**Volumen** (actualizado el 2026‑12‑05): el 2026‑11‑02 sonaba bajo incluso con Android al máximo. El 2026‑12‑05 suena fuerte en la misma tablet (ZUI 18.0.12.187), tanto con hub como conectado directamente. La tablet y los auriculares eran los mismos los dos días, así que se desconoce la causa de aquel volumen bajo. Leído con root en otro móvil, el volumen USB propio del mando ya está casi al máximo (145 de 147, −1,3 dB), así que el mando no lo limita.
 
-G9 Control no puede subirlo.
+- Home + cruceta ↑/↓ solo envía teclas de volumen normales a Android.
+- La app oficial no tiene ningún comando de audio.
 
 ## La app oficial puede sobrescribir la configuración
 
