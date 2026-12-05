@@ -32,6 +32,8 @@ Con **Fijo** y **Respiración**, el mando ignora la escritura de ese byte (la ap
 
 Con **Arcoíris** (`04`), el byte 10 **se guarda y regula el brillo**: `FF` es el máximo, `20` se ve claramente más tenue, y M + stick izquierdo ↑↓ lo cambia sin tocar la B (comprobado en el G9 2026, 2026‑12‑05; lo encontró en el firmware quien abrió el [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2)). Para devolver el byte 10 a un valor, escríbelo primero con Arcoíris y después cambia el efecto.
 
+`00` apaga el arcoíris; `03` todavía se ve, tenue. Desde la 0.11.5, G9 Control lo cambia con el deslizador **Brillo** cuando está elegido Arcoíris (1–100 %, solo en el G9 2026).
+
 ## El valor de modo “DS5” lleva a Xbox
 
 `08 02 07 01 08 01`, el valor que otros mandos GameSir usan para DS5, pone el G9 2026 en **modo Xbox**. El valor 11 (X‑INPUT) se rechaza. No hay forma conocida de pasar de Android a DS5 directamente. Desde Xbox no hay canal de configuración: la vuelta es con Vista + Menú.
@@ -39,6 +41,8 @@ Con **Arcoíris** (`04`), el byte 10 **se guarda y regula el brillo**: `FF` es e
 ## Submodo GAME_HUB
 
 La app oficial pone el submodo `03` (GAME_HUB) cada vez que se conecta. En ese submodo el mando envía además **su estado de entrada por el canal de configuración** (paquetes de 64 bytes que empiezan por `43`). Hay que ignorarlos o volver al submodo `01` con `08 02 07 01 01 01`.
+
+En GAME_HUB, un **botón trasero asignado a Home** pierde las pulsaciones cortas. Si se mantiene, el mando envía una pulsación de Home de 1,5 s fijos, dure lo que dure (comprobado en el G9 2026, 2026‑12‑05). En el submodo `01` llegan todas con su duración real. El submodo no se guarda: **al desconectar el mando y volver a conectarlo**, vuelve al `01`. Desde la 0.11.5, G9 Control avisa cuando lee el submodo `03`.
 
 ## El aviso de modo depende de la luz del Home
 

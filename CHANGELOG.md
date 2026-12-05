@@ -2,6 +2,12 @@
 
 **English** · [Español](CHANGELOG.es.md)
 
+## 0.11.5 — 2026‑12‑05
+
+- **Rainbow brightness (G9 2026):** with the Rainbow effect, the ring’s **Brightness** slider now changes the rainbow’s brightness (1–100 %). The controller stores it in a byte that Solid and Breathing ignore; thanks to the reporter of [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2), who found it in the firmware. Hue and saturation are greyed out with Rainbow, since it doesn’t use them. Profiles and backups saved with Rainbow restore its brightness too. Not yet checked on the G9 (2025) and G9 无极, so there it works as before.
+- **Fixed: “Sync” for the rings.** It started off when both rings showed the same effect but kept different colors (for example, two rainbows), so only one ring changed. Now it compares only what the effect uses and stays on after applying.
+- **GAME_HUB warning:** Lenovo’s app leaves the controller in a submode (GAME_HUB) in which a back button assigned to Home only works when held: a short press does nothing. G9 Control now warns when it reads that submode (Controller screen and back buttons). Unplugging the controller and plugging it back in returns it to the normal submode.
+
 ## 0.11.4 — 2026‑12‑03 (stable)
 
 Thanks to everyone who sent diagnostics. Most of these fixes are for macros longer than 11 steps, made with Lenovo’s app:

@@ -32,6 +32,8 @@ With **Solid** and **Breathing**, the controller ignores writes to that byte (th
 
 With **Rainbow** (`04`), byte 10 **is stored and sets the brightness**: `FF` is full, `20` is clearly dimmer, and M + left stick ↑↓ steps it while B stays unchanged (verified on the G9 2026, 2026‑12‑05; found in the firmware by the reporter of [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2)). To put byte 10 back to a value, write it with Rainbow first, then change the effect.
 
+`00` turns the rainbow off; `03` is still visible, dimly. Since 0.11.5, G9 Control changes it with the **Brightness** slider when Rainbow is selected (1–100 %, G9 2026 only).
+
 ## The “DS5” mode value leads to Xbox
 
 `08 02 07 01 08 01`, the value other GameSir controllers use for DS5, puts the G9 2026 into **Xbox mode**. Value 11 (X‑INPUT) is rejected. There is no known way to go from Android straight to DS5. In Xbox there is no configuration channel: going back requires View + Menu.
@@ -39,6 +41,8 @@ With **Rainbow** (`04`), byte 10 **is stored and sets the brightness**: `FF` is 
 ## GAME_HUB submode
 
 The official app sets submode `03` (GAME_HUB) every time it connects. In that submode the controller also sends **its input state over the configuration channel** (64‑byte packets starting with `43`). Ignore them or go back to submode `01` with `08 02 07 01 01 01`.
+
+In GAME_HUB, a **back button assigned to Home** loses short presses. When held, the controller sends a Home press of a fixed 1.5 s, however long you hold it (verified on the G9 2026, 2026‑12‑05). In submode `01`, every press arrives with its real length. The submode is not stored: **unplugging the controller and plugging it back in** returns it to `01`. Since 0.11.5, G9 Control warns when it reads submode `03`.
 
 ## The mode blink depends on the Home light
 

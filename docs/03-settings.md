@@ -83,7 +83,7 @@ The stick rings are “strips” 1 (left) and 2 (right).
 - **HSB color:** H 0–255 (= 0–360°), S 0–100, B 0–100. **B is the actual brightness.**
 - **Effects:** `01` solid · `02` breathing · `04` rainbow · `FF` off. The M + stick ← → shortcut cycles through them in that order.
 - **Speed:** 0–255 (animated effects only). The official interface shows it in %: `byte = (% × 255 + 50) / 100`.
-- **Byte 10:** the official app calls it “brightness”. With Solid and Breathing **the controller ignores writes to it**, and only the factory reset changes it (to 128). **With Rainbow it is stored and sets the rainbow’s brightness** (0–255); see [firmware issues](05-firmware-issues-and-limitations.md#ring-byte-10).
+- **Byte 10:** the official app calls it “brightness”. With Solid and Breathing **the controller ignores writes to it**, and only the factory reset changes it (to 128). **With Rainbow it is stored and sets the rainbow’s brightness** (0–255); see [firmware issues](05-firmware-issues-and-limitations.md#ring-byte-10). G9 Control 0.11.5 edits it with the Brightness slider when Rainbow is selected.
 - ⚠️ **The controller rounds the color down when storing it:** writing H 179 S 100 B 25 reads back as 178 / 100 / 24. To get the exact value, write the target plus the observed difference (180 → stored as 179). When verifying, allow a tolerance of ±2.
 
 ## Home light (`05 08`)
