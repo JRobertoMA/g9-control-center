@@ -2,6 +2,11 @@
 
 **English** · [Español](CHANGELOG.es.md)
 
+## 0.11.6 — 2026‑12‑06 (stable)
+
+- **Tablet shortcuts only answer to Legion G9 controllers.** View + button and the on‑screen handle used to react to any controller from the same maker (GameSir), and to any Xbox 360 controller. Now they only react to the G9 models G9 Control supports, in Android, DS5 or Xbox mode. This lets G9 Control live alongside other shortcut apps, such as G8 Control for the GameSir G8+.
+- **Rainbow brightness on the G9 (2025) too.** The reporter of [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2) read the G9 (2025) firmware, and it handles rainbow brightness like the G9 2026. It hasn’t been tried on a real G9 (2025) yet. If you have one, please check it: set the rings to Rainbow, press M + left stick ↑ and tap **Read configuration**. The Brightness slider should change. The G9 无极 stays as before until testers check it.
+
 ## 0.11.5 — 2026‑12‑05 (stable)
 
 - **Rainbow brightness (G9 2026):** with the Rainbow effect, the ring’s **Brightness** slider now changes the rainbow’s brightness (1–100 %). The controller stores it in a byte that Solid and Breathing ignore; thanks to the reporter of [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2), who found it in the firmware. Hue and saturation are greyed out with Rainbow, since it doesn’t use them. Profiles and backups saved with Rainbow restore its brightness too. Not yet checked on the G9 (2025) and G9 无极, so there it works as before.

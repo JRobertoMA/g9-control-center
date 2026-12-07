@@ -21,7 +21,8 @@ El código fuente no se publica por ahora.
 
 | Versión | Archivo | SHA‑256 |
 |---|---|---|
-| **0.11.5 (estable)** | `G9Control-0.11.5.apk` (en *Releases*) | `180423b401ff06805e050398d3c0dfcef9d2e01451253a80fec93aa68a67f5a3` |
+| **0.11.6 (estable)** | `G9Control-0.11.6.apk` (en *Releases*) | `e78fae1208a33041e763bcce58179248ef143493f4920429c170602cd27cb621` |
+| 0.11.5 | `G9Control-0.11.5.apk` (en *Releases*) | `180423b401ff06805e050398d3c0dfcef9d2e01451253a80fec93aa68a67f5a3` |
 | 0.11.4 | `G9Control-0.11.4.apk` (en *Releases*) | `c72e00a50b0be58584361139dc0b7b74c0ecae436339c5c7b29abe4f0f71162d` |
 | 0.11.2 | `G9Control-0.11.2.apk` (en *Releases*) | `60ed698444eca4c4351682a4806857506c3007caeea51ef02e09d9528b5c4898` |
 | 0.11.1 | `G9Control-0.11.1.apk` (en *Releases*) | `25e001fb99443ebf6aa06933d55bad0adb40e6adab5765e847d21bc6f0061a79` |

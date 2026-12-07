@@ -32,7 +32,9 @@ Con **Fijo** y **Respiración**, el mando ignora la escritura de ese byte (la ap
 
 Con **Arcoíris** (`04`), el byte 10 **se guarda y regula el brillo**: `FF` es el máximo, `20` se ve claramente más tenue, y M + stick izquierdo ↑↓ lo cambia sin tocar la B (comprobado en el G9 2026, 2026‑12‑05; lo encontró en el firmware quien abrió el [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2)). Para devolver el byte 10 a un valor, escríbelo primero con Arcoíris y después cambia el efecto.
 
-`00` apaga el arcoíris; `03` todavía se ve, tenue. Desde la 0.11.5, G9 Control lo cambia con el deslizador **Brillo** cuando está elegido Arcoíris (1–100 %, solo en el G9 2026).
+`00` apaga el arcoíris; `03` todavía se ve, tenue. Desde la 0.11.5, G9 Control lo cambia con el deslizador **Brillo** cuando está elegido Arcoíris (1–100 %).
+
+Otros modelos, según la lectura de su firmware que hizo la misma persona (sin probar en los mandos): el **G9 (2025)** (0.48) se comporta como el 2026, y G9 Control le activa el deslizador desde la 0.11.6. En el **G9 无极** (0.09), el byte 10 regularía el brillo del Arcoíris y también el de su efecto multicolor extra (FLOW, `03`). Hasta que lo confirmen los probadores, G9 Control conserva en ese modelo el byte 10 tal como se leyó.
 
 ## El valor de modo “DS5” lleva a Xbox
 

@@ -32,7 +32,9 @@ With **Solid** and **Breathing**, the controller ignores writes to that byte (th
 
 With **Rainbow** (`04`), byte 10 **is stored and sets the brightness**: `FF` is full, `20` is clearly dimmer, and M + left stick ↑↓ steps it while B stays unchanged (verified on the G9 2026, 2026‑12‑05; found in the firmware by the reporter of [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2)). To put byte 10 back to a value, write it with Rainbow first, then change the effect.
 
-`00` turns the rainbow off; `03` is still visible, dimly. Since 0.11.5, G9 Control changes it with the **Brightness** slider when Rainbow is selected (1–100 %, G9 2026 only).
+`00` turns the rainbow off; `03` is still visible, dimly. Since 0.11.5, G9 Control changes it with the **Brightness** slider when Rainbow is selected (1–100 %).
+
+Other models, from a reading of their firmware by the same reporter (not tried on the controllers): the **G9 (2025)** (0.48) behaves like the 2026, and G9 Control enables the slider for it since 0.11.6. On the **G9 无极** (0.09), byte 10 would set the brightness of both Rainbow and its extra multicolor effect (FLOW, `03`). Until testers confirm it, G9 Control keeps byte 10 as read on that model.
 
 ## The “DS5” mode value leads to Xbox
 

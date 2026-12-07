@@ -2,6 +2,11 @@
 
 [English](CHANGELOG.md) · **Español**
 
+## 0.11.6 — 2026‑12‑06 (estable)
+
+- **Los atajos de la tablet solo responden a los mandos Legion G9.** Vista + botón y el asa en pantalla reaccionaban a cualquier mando del mismo fabricante (GameSir) y a cualquier mando de Xbox 360. Ahora solo reaccionan a los modelos G9 que admite G9 Control, en modo Android, DS5 o Xbox. Así G9 Control puede convivir con otras apps de atajos, como G8 Control para el GameSir G8+.
+- **Brillo del arcoíris también en el G9 (2025).** Quien abrió el [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2) leyó el firmware del G9 (2025), y trata el brillo del arcoíris igual que el G9 2026. Aún no se ha probado en un G9 (2025) real. Si tienes uno, compruébalo: pon los anillos en Arcoíris, pulsa M + stick izquierdo ↑ y toca **Leer configuración**. El deslizador Brillo debería cambiar. El G9 无极 sigue como antes hasta que lo comprueben los probadores.
+
 ## 0.11.5 — 2026‑12‑05 (estable)
 
 - **Brillo del arcoíris (G9 2026):** con el efecto Arcoíris, el deslizador **Brillo** del anillo regula ahora el brillo del arcoíris (1–100 %). El mando lo guarda en un byte que Fijo y Respiración ignoran; gracias a quien abrió el [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2), que lo encontró en el firmware. Con Arcoíris, el tono y la saturación quedan desactivados, porque no los usa. Los perfiles y respaldos guardados con Arcoíris también restauran su brillo. Aún sin comprobar en el G9 (2025) y el G9 无极, así que en ellos funciona como antes.
