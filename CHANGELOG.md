@@ -2,6 +2,13 @@
 
 **English** · [Español](CHANGELOG.es.md)
 
+## 0.11.7 — 2026‑12‑07 (stable)
+
+- **Rainbow and Multicolor brightness on the G9 无极, with “Pending tests”.** The tester in [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2) confirmed that, on the G9 无极, the Brightness slider did nothing with Rainbow or Multicolor. That was expected: the slider changed the color’s brightness, which those effects ignore. According to its firmware, the G9 无极 keeps their brightness in a separate setting. G9 Control now offers two short tests in the blue **Pending tests** banner on the Controller screen: the rings switch to Rainbow and then to Multicolor, very dim, and you say whether you see it. Your settings are put back afterwards. When both tests pass and you send the diagnostic, the slider controls the brightness of both effects on that tablet.
+- **Speed with Multicolor** (G9 无极): the Speed slider is now enabled for that effect too.
+- **Fixed:** with Rainbow, the brightness slider’s thumb sat slightly to the left of the Speed thumb at the same value. Both now use the same 0–100 scale; the minimum is still 1 %, because 0 % turns the rainbow off.
+- **Pending tests:** the notice shown before starting now lists only the tests that will run. Before, it always said the controller would vibrate, be reset to factory settings and switch to DS5, even when those tests were already done.
+
 ## 0.11.6 — 2026‑12‑06 (stable)
 
 - **Tablet shortcuts only answer to Legion G9 controllers.** View + button and the on‑screen handle used to react to any controller from the same maker (GameSir), and to any Xbox 360 controller. Now they only react to the G9 models G9 Control supports, in Android, DS5 or Xbox mode. This lets G9 Control live alongside other shortcut apps, such as G8 Control for the GameSir G8+.

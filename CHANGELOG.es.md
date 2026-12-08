@@ -2,6 +2,13 @@
 
 [English](CHANGELOG.md) · **Español**
 
+## 0.11.7 — 2026‑12‑07 (estable)
+
+- **Brillo del Arcoíris y del Multicolor en el G9 无极, con «Pruebas pendientes».** El probador del [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2) confirmó que, en el G9 无极, el deslizador Brillo no cambiaba nada con Arcoíris ni con Multicolor. Era lo esperado: el deslizador cambiaba el brillo del color, que esos efectos ignoran. Según su firmware, el G9 无极 guarda su brillo en un ajuste aparte. G9 Control ofrece ahora dos pruebas cortas en la banda azul **Pruebas pendientes** de la pantalla Mando: los anillos pasan a Arcoíris y luego a Multicolor, muy tenues, y tú dices si lo ves. Después se restaura tu configuración. Cuando las dos se superan y envías el diagnóstico, el deslizador regula el brillo de los dos efectos en esa tablet.
+- **Velocidad con Multicolor** (G9 无极): el deslizador Velocidad ya está activo también con ese efecto.
+- **Arreglado:** con Arcoíris, el pulgar del deslizador de brillo quedaba un poco a la izquierda del de Velocidad al mismo valor. Ahora los dos usan la misma escala de 0 a 100; el mínimo sigue siendo 1 %, porque el 0 % apaga el arcoíris.
+- **Pruebas pendientes:** el aviso antes de empezar nombra solo las pruebas que se van a hacer. Antes decía siempre que el mando vibraría, se restablecería a los valores de fábrica y pasaría a DS5, aunque esas pruebas ya estuvieran hechas.
+
 ## 0.11.6 — 2026‑12‑06 (estable)
 
 - **Los atajos de la tablet solo responden a los mandos Legion G9.** Vista + botón y el asa en pantalla reaccionaban a cualquier mando del mismo fabricante (GameSir) y a cualquier mando de Xbox 360. Ahora solo reaccionan a los modelos G9 que admite G9 Control, en modo Android, DS5 o Xbox. Así G9 Control puede convivir con otras apps de atajos, como G8 Control para el GameSir G8+.

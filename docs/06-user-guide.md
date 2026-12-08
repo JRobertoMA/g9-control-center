@@ -36,7 +36,7 @@ In the settings sections, the floating **Restore backup** button (bottom right) 
 - **Emulators (PS2 and others):** if the vibration feels too strong, level 1 (25 %) is the softest setting that still vibrates. To go lower, use the emulator's own vibration or rumble scale.
 
 ### Lights
-- **Light rings** around the sticks: effect (solid, breathing, rainbow, off), color, saturation, brightness and speed, together or separately. With Rainbow, the brightness slider sets the rainbow’s brightness (G9 2026 and G9 (2025)).
+- **Light rings** around the sticks: effect (solid, breathing, rainbow, off), color, saturation, brightness and speed, together or separately. With Rainbow, the brightness slider sets the rainbow’s brightness (G9 2026 and G9 (2025)). On the G9 无极 it does so with Rainbow and Multicolor once its **Pending tests** are passed.
 - **Home button light.**
 
 ### Buttons

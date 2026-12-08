@@ -34,7 +34,7 @@ With **Rainbow** (`04`), byte 10 **is stored and sets the brightness**: `FF` is 
 
 `00` turns the rainbow off; `03` is still visible, dimly. Since 0.11.5, G9 Control changes it with the **Brightness** slider when Rainbow is selected (1–100 %).
 
-Other models, from a reading of their firmware by the same reporter (not tried on the controllers): the **G9 (2025)** (0.48) behaves like the 2026, and G9 Control enables the slider for it since 0.11.6. On the **G9 无极** (0.09), byte 10 would set the brightness of both Rainbow and its extra multicolor effect (FLOW, `03`). Until testers confirm it, G9 Control keeps byte 10 as read on that model.
+Other models, from a reading of their firmware by the same reporter (not tried on the controllers): the **G9 (2025)** (0.48) behaves like the 2026, and G9 Control enables the slider for it since 0.11.6. On the **G9 无极** (0.09), byte 10 would set the brightness of both Rainbow and its extra multicolor effect (FLOW, `03`). Since 0.11.7, G9 Control checks it with two steps in **Pending tests**; until they pass on a tablet, it keeps byte 10 as read on that model.
 
 ## The “DS5” mode value leads to Xbox
 

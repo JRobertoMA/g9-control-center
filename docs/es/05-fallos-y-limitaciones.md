@@ -34,7 +34,7 @@ Con **Arcoíris** (`04`), el byte 10 **se guarda y regula el brillo**: `FF` es e
 
 `00` apaga el arcoíris; `03` todavía se ve, tenue. Desde la 0.11.5, G9 Control lo cambia con el deslizador **Brillo** cuando está elegido Arcoíris (1–100 %).
 
-Otros modelos, según la lectura de su firmware que hizo la misma persona (sin probar en los mandos): el **G9 (2025)** (0.48) se comporta como el 2026, y G9 Control le activa el deslizador desde la 0.11.6. En el **G9 无极** (0.09), el byte 10 regularía el brillo del Arcoíris y también el de su efecto multicolor extra (FLOW, `03`). Hasta que lo confirmen los probadores, G9 Control conserva en ese modelo el byte 10 tal como se leyó.
+Otros modelos, según la lectura de su firmware que hizo la misma persona (sin probar en los mandos): el **G9 (2025)** (0.48) se comporta como el 2026, y G9 Control le activa el deslizador desde la 0.11.6. En el **G9 无极** (0.09), el byte 10 regularía el brillo del Arcoíris y también el de su efecto multicolor extra (FLOW, `03`). Desde la 0.11.7, G9 Control lo comprueba con dos pasos de **Pruebas pendientes**; hasta que se superan en una tablet, conserva en ese modelo el byte 10 tal como se leyó.
 
 ## El valor de modo “DS5” lleva a Xbox
 
