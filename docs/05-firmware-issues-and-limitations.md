@@ -30,11 +30,11 @@ When storing a color, the controller rounds it down (H 179 → 178, B 25 → 24)
 
 With **Solid** and **Breathing**, the controller ignores writes to that byte (the official app calls it “brightness”), and only the factory reset changes it (to 128). There, the actual brightness is the color’s B.
 
-With **Rainbow** (`04`), byte 10 **is stored and sets the brightness**: `FF` is full, `20` is clearly dimmer, and M + left stick ↑↓ steps it while B stays unchanged (verified on the G9 2026, 2026‑12‑05; found in the firmware by the reporter of [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2)). To put byte 10 back to a value, write it with Rainbow first, then change the effect.
+With **Rainbow** (`04`), byte 10 **is stored and sets the brightness**: `FF` is full, `20` is clearly dimmer, and M + left stick ↑↓ steps it while B stays unchanged (verified on the G9 2026, 2026‑12‑05; found in the firmware by the reporter of [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2)). To put byte 10 back to a value, write it with Rainbow first, then change the effect (since 0.11.8, G9 Control’s restore does this by itself).
 
 `00` turns the rainbow off; `03` is still visible, dimly. Since 0.11.5, G9 Control changes it with the **Brightness** slider when Rainbow is selected (1–100 %).
 
-Other models, from a reading of their firmware by the same reporter (not tried on the controllers): the **G9 (2025)** (0.48) behaves like the 2026, and G9 Control enables the slider for it since 0.11.6. On the **G9 无极** (0.09), byte 10 would set the brightness of both Rainbow and its extra multicolor effect (FLOW, `03`). Since 0.11.7, G9 Control checks it with two steps in **Pending tests**; until they pass on a tablet, it keeps byte 10 as read on that model.
+Other models, from a reading of their firmware by the same reporter (not tried on the controllers): the **G9 (2025)** (0.48) behaves like the 2026, and G9 Control enables the slider for it since 0.11.6. On the **G9 无极** (0.09), byte 10 would set the brightness of both Rainbow and its extra multicolor effect (FLOW, `03`). Two testers confirmed it with G9 Control 0.11.7’s **Pending tests**, and since 0.11.8 the slider handles both effects on every G9 无极.
 
 ## The “DS5” mode value leads to Xbox
 

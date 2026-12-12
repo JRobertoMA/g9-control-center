@@ -36,7 +36,7 @@ En las secciones de ajustes, el botón flotante **Restaurar respaldo** (abajo a 
 - **Emuladores (PS2 y otros):** si la vibración es demasiado fuerte, el nivel 1 (25 %) es lo más suave que aún vibra. Para bajarla más, usa la escala de vibración del propio emulador.
 
 ### Luces
-- **Anillos de luz** de los sticks: efecto (fijo, respiración, arcoíris, apagado), color, saturación, brillo y velocidad, juntos o por separado. Con Arcoíris, el deslizador de brillo regula el brillo del arcoíris (G9 2026 y G9 (2025)). En el G9 无极 lo hace con Arcoíris y Multicolor cuando se superan sus **Pruebas pendientes**.
+- **Anillos de luz** de los sticks: efecto (fijo, respiración, arcoíris, apagado), color, saturación, brillo y velocidad, juntos o por separado. Con Arcoíris, el deslizador de brillo regula el brillo del arcoíris (G9 2026 y G9 (2025)). En el G9 无极 lo hace con Arcoíris y Multicolor.
 - **Luz del botón Home.**
 
 ### Botones

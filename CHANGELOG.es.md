@@ -2,6 +2,11 @@
 
 [English](CHANGELOG.md) · **Español**
 
+## 0.11.8 — 2026‑12‑09 (estable)
+
+- **Brillo del Arcoíris y del Multicolor en todos los G9 无极.** Dos probadores superaron en su G9 无极 las «Pruebas pendientes» de la 0.11.7 (gracias, [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2)), así que el deslizador Brillo regula los dos efectos en cualquier G9 无极, sin hacer las pruebas.
+- **Al restaurar también vuelve el brillo del arcoíris.** «Restaurar todo», los perfiles y las pruebas guiadas devuelven el brillo del arcoíris aunque los anillos estén en Fijo, Respiración o Apagado, donde el mando no lo guarda. Los anillos se ven un instante en Arcoíris antes del efecto guardado. Antes podía quedar cambiado: por ejemplo, después de la prueba de valores de fábrica.
+
 ## 0.11.7 — 2026‑12‑07 (estable)
 
 - **Brillo del Arcoíris y del Multicolor en el G9 无极, con «Pruebas pendientes».** El probador del [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2) confirmó que, en el G9 无极, el deslizador Brillo no cambiaba nada con Arcoíris ni con Multicolor. Era lo esperado: el deslizador cambiaba el brillo del color, que esos efectos ignoran. Según su firmware, el G9 无极 guarda su brillo en un ajuste aparte. G9 Control ofrece ahora dos pruebas cortas en la banda azul **Pruebas pendientes** de la pantalla Mando: los anillos pasan a Arcoíris y luego a Multicolor, muy tenues, y tú dices si lo ves. Después se restaura tu configuración. Cuando las dos se superan y envías el diagnóstico, el deslizador regula el brillo de los dos efectos en esa tablet.

@@ -2,6 +2,11 @@
 
 **English** · [Español](CHANGELOG.es.md)
 
+## 0.11.8 — 2026‑12‑09 (stable)
+
+- **Rainbow and Multicolor brightness on every G9 无极.** Two testers passed the 0.11.7 “Pending tests” on their G9 无极 (thanks, [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2)), so the Brightness slider now controls both effects on every G9 无极, without running the tests.
+- **Restoring brings back the rainbow brightness too.** “Restore all”, profiles and the guided tests now put back the rainbow brightness even when the rings are on Solid, Breathing or Off, where the controller doesn’t store it. The rings show Rainbow for a moment before the saved effect. Before, it could stay changed: for example, after the factory‑settings test.
+
 ## 0.11.7 — 2026‑12‑07 (stable)
 
 - **Rainbow and Multicolor brightness on the G9 无极, with “Pending tests”.** The tester in [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2) confirmed that, on the G9 无极, the Brightness slider did nothing with Rainbow or Multicolor. That was expected: the slider changed the color’s brightness, which those effects ignore. According to its firmware, the G9 无极 keeps their brightness in a separate setting. G9 Control now offers two short tests in the blue **Pending tests** banner on the Controller screen: the rings switch to Rainbow and then to Multicolor, very dim, and you say whether you see it. Your settings are put back afterwards. When both tests pass and you send the diagnostic, the slider controls the brightness of both effects on that tablet.
