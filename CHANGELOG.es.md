@@ -2,6 +2,11 @@
 
 [English](CHANGELOG.md) · **Español**
 
+## 0.11.9 — 2026‑12‑23 (estable)
+
+- **Arreglado: «Rodea para buscar» dentro de las apps en Android 17.** Tras la actualización a Android 17, Vista + R3 y el asa solo abrían la búsqueda en la pantalla de inicio. Dentro de una app, G9 Control creía que la barra de navegación estaba oculta, deslizaba antes para mostrarla y salía la barra de tareas, así que la búsqueda no se abría. Ahora lee bien el estado de la barra, tanto visible como en apps a pantalla completa.
+- **Arreglado: barra de estado con el tema claro.** Con el sistema en tema claro, la hora y los iconos de la barra de estado salían negros sobre el fondo oscuro de la app. Ahora son siempre claros, porque la app siempre es oscura.
+
 ## 0.11.8 — 2026‑12‑09 (estable)
 
 - **Brillo del Arcoíris y del Multicolor en todos los G9 无极.** Dos probadores superaron en su G9 无极 las «Pruebas pendientes» de la 0.11.7 (gracias, [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2)), así que el deslizador Brillo regula los dos efectos en cualquier G9 无极, sin hacer las pruebas.

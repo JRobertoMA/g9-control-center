@@ -2,6 +2,11 @@
 
 **English** · [Español](CHANGELOG.es.md)
 
+## 0.11.9 — 2026‑12‑23 (stable)
+
+- **Fixed: Circle to Search inside apps on Android 17.** After the update to Android 17, View + R3 and the handle only opened the search on the home screen. Inside an app, G9 Control thought the navigation bar was hidden, swiped up first to reveal it and brought up the taskbar instead, so the search didn’t open. Now it reads the bar’s state correctly, with the bar visible and in full‑screen apps.
+- **Fixed: status bar on light theme.** With the system on light theme, the clock and the status bar icons were black over the app’s dark background. They are now always light, as the app is always dark.
+
 ## 0.11.8 — 2026‑12‑09 (stable)
 
 - **Rainbow and Multicolor brightness on every G9 无极.** Two testers passed the 0.11.7 “Pending tests” on their G9 无极 (thanks, [issue #2](https://github.com/JRobertoMA/g9-control-center/issues/2)), so the Brightness slider now controls both effects on every G9 无极, without running the tests.
